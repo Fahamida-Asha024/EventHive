@@ -1,10 +1,5 @@
 
-import {
-  Request,
-  Response,
-  NextFunction
-} from "express";
-
+import { Request, Response, NextFunction } from "express";
 import { AppError } from "../utils/AppError";
 
 export const globalErrorHandler = (
@@ -13,15 +8,18 @@ export const globalErrorHandler = (
   res: Response,
   next: NextFunction
 ): void => {
+  // Log complete error details for debugging
+  console.error("========== GLOBAL ERROR ==========");
+  console.error("Request Method:", req.method);
+  console.error("Request URL:", req.originalUrl);
+  console.error("Error Name:", err.name);
+  console.error("Error Message:", err.message);
+  console.error("Error Stack:", err.stack);
+  console.error("==================================");
+
   let statusCode = 500;
   let message = "Internal server error";
-
-  let errors:
-    | {
-        field: string;
-        message: string;
-      }[]
-    | undefined;
+  let errors: { field: string; message: string }[] | undefined;
 
   if (err instanceof AppError) {
     statusCode = err.statusCode;

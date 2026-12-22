@@ -558,7 +558,7 @@ Testing included:
 https://github.com/Fahamida-Asha024/EventHive
 
 **Live Backend API:**  
-
+ https://eventhive-1-3qoe.onrender.com
 
 **Interview Video:**  
 
