@@ -9,7 +9,7 @@ const startServer = async (): Promise<void> => {
     await testDatabaseConnection();
 
     // Start Express server
-    app.listen(env.PORT, () => {
+    app.listen(env.PORT, "0.0.0.0", () => {
       console.log(`EventHive server running on port ${env.PORT}`);
       console.log(`API URL: http://localhost:${env.PORT}/api/v1`);
     });
