@@ -561,7 +561,7 @@ https://github.com/Fahamida-Asha024/EventHive
  https://eventhive-1-3qoe.onrender.com
 
 **Interview Video:**  
-
+https://drive.google.com/file/d/1zzcjXcvxxRAr8qrgJ-3rEzM8BjY1Bust/view?usp=sharing
 
 
 The live deployment URL and interview video link will be added after deployment and video publication.
